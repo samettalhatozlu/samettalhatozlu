@@ -1,4 +1,4 @@
-## 👋 Merhaba, Ben Samet Talha Tozlu
+## Merhaba, Ben Samet Talha Tozlu
 
 ### Hakkımda  
 
@@ -8,11 +8,11 @@
 
 ---
 
-### 🛠️ Yetkinlikler ve Teknoloji Yığını  
+### Yetkinlikler ve Teknoloji Yığını  
 
 Analiz süreçlerini teknik bilgiyle destekleyerek, ekipler arası güçlü bir köprü oluşturuyorum.
 
-#### 💻 Programlama ve Geliştirme  
+#### Programlama ve Geliştirme  
 
 <p align="left">
   <img src="https://skillicons.dev/icons?i=python,php,js,mysql,cursor&perline=6" />
@@ -27,7 +27,7 @@ Analiz süreçlerini teknik bilgiyle destekleyerek, ekipler arası güçlü bir 
 
 ---
 
-### 🤖 Yapay Zeka ve Metodolojiler  
+### Yapay Zeka ve Metodolojiler  
 
 * **AI Entegrasyonu:** Ollama ve LangChain ile yerel LLM çözümleri ve API entegrasyonları.  
 * **Proje Yönetimi:** Agile (Scrum/Kanban) ve Waterfall metodolojilerinde deneyim.  
@@ -35,7 +35,7 @@ Analiz süreçlerini teknik bilgiyle destekleyerek, ekipler arası güçlü bir 
 
 ---
 
-### 🚀 Öne Çıkan Projeler  
+### Öne Çıkan Projeler  
 
 * **Taskera:**  
   Proje yönetim süreçlerini yapay zeka tahminleriyle optimize eden iş takip yazılımı.  
