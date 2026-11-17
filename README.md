@@ -46,6 +46,6 @@ Analiz süreçlerini teknik bilgiyle destekleyerek, ekipler arası güçlü bir 
 * **OpenSky iPaaS Platform:** Gerçek zamanlı uçuş verilerini yapay zeka desteğiyle işleyen ve kullanıcıya analiz, öngörü ve öneri sunan bir havacılık entegrasyon platformudur. 
 
 ---
-### 📬 İletişim  
+### İletişim  
 
 <a href="https://www.linkedin.com/in/samettalhatozlu/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" height="25"/></a> <a href="mailto:samettalhatozlu3422@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" height="25"/></a>
