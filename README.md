@@ -55,19 +55,11 @@ kısa sürede çalışan bir prototipe dönüştürmek en çok keyif aldığım 
 
 ## Yetkinlikler
 
-**Diller ve araçlar**
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=python,php,js,ts,java,go,nextjs,spring,flask,mysql,sqlite,supabase,docker,git&perline=14" alt="Python, PHP, JavaScript, TypeScript, Java, Go, Next.js, Spring, Flask, MySQL, SQLite, Supabase, Docker, Git">
-</p>
-
 | Alan | Kullandıklarım |
 | :--- | :--- |
 | **Yapay zeka** | LLM entegrasyonu (OpenAI, Groq, OpenRouter, Gemini, Ollama), yapay zeka ajanları, LangChain, RAG, prompt engineering, Whisper |
-| **Veri ve karar bilimi** | AHP, TOPSIS, Monte Carlo, VaR ve CVaR, Random Forest, graf analitiği, Power BI |
-| **Yazılım** | Python, PHP, Java (Spring Boot) ve Go ile backend; Next.js ve JavaScript ile arayüz; REST API ve ilişkisel veritabanı tasarımı |
 | **İş analizi ve test** | Gereksinim analizi, süreç modelleme, teknik dokümantasyon, paydaş yönetimi; Jira, Confluence, Postman |
-| **Proje yönetimi** | Agile (Scrum, Kanban), Waterfall, AI Product Management |
+| **Proje yönetimi** | Agile (Scrum, Kanban), AI Product Management |
 
 ---
 
