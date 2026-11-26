@@ -23,12 +23,6 @@ gereksinimlere dönüştürüyor, iş birimleri ile yazılım ve yapay zeka ekip
 Üniversitesi Yönetim Bilişim Sistemleri bölümünde tamamladım. Bir ihtiyacı netleştirip dokümante etmek, ardından onu
 kısa sürede çalışan bir prototipe dönüştürmek en çok keyif aldığım iş.
 
-**Şu anda odaklandıklarım**
-
-- Havacılıkta yapay zeka ajanları ve insan onaylı (human-in-the-loop) karar süreçleri
-- Kanıta dayalı yapay zeka karar desteği: AHP, TOPSIS ve Monte Carlo gibi yöntemlerin iş süreçlerine uygulanması
-- RAG, yerel dil modelleri ve kişisel verilere duyarlı (KVKK) veri işleme
-
 ---
 
 ## Deneyim
